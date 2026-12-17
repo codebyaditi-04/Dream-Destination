@@ -5,13 +5,13 @@ Dream Destination uses MySQL to store travel destinations, states, attractions a
 
 ## 2. Tables
 
-Table - Purpose 
-states - Stores state details 
-destinations - Stores destination details 
-destination_images - Stores destination images 
-attractions - Stores tourist attractions 
-packages - Stores travel package details 
-package_destinations - Connects packages with destinations 
+- Table - Purpose 
+- states - Stores state details 
+- destinations - Stores destination details 
+- destination_images - Stores destination images 
+- attractions - Stores tourist attractions 
+- packages - Stores travel package details 
+- package_destinations - Connects packages with destinations 
 
 ## 3. Relationships
 - One state can have many destinations.
@@ -29,5 +29,4 @@ package_destinations - Connects packages with destinations
 ## 5. Important Notes
 - Create the tables before inserting sample data.
 - The database uses MySQL.
-- Do not upload `.env` or database passwords to GitHub.
 - Additional tables may be added for other backend features.
